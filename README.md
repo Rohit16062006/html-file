@@ -1,2 +1,2 @@
 # html-file
-a simple web
+a simple web page 
